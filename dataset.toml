@@ -1,0 +1,3 @@
+version = "1.0.0"
+name = "infrafix/infrafix-bench"
+description = "DevOps repair tasks across Kubernetes, REST integration, and SQL/data pipelines"

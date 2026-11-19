@@ -1,0 +1,1 @@
+Repair the Kubernetes manifests in /app/manifests.yaml. The resources must be valid, internally consistent, and preserve the original resource inventory.

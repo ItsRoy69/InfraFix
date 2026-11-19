@@ -1,0 +1,2 @@
+task,oracle_passes,nop_passes,deterministic
+k8s-001,1/1,0,true

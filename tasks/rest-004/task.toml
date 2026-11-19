@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "infrafix/rest-004"
+version = "1.0.0"
+description = "InfraFix-Bench rest repair task"
+authors = []
+keywords = ["infrafix", "rest", "repair"]
+
+[metadata]
+family = "rest"
+difficulty = "L2"
+bugs = "missing retry, wrong date parsing"
+seed = "2029"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

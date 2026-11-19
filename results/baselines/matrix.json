@@ -1,0 +1,20 @@
+{
+  "attempts": 3,
+  "matrix": [
+    {
+      "config": 1,
+      "agent": "claude-code",
+      "model": "<frontier-model>"
+    },
+    {
+      "config": 2,
+      "agent": "mini-swe-agent",
+      "model": "<frontier-model>"
+    },
+    {
+      "config": 3,
+      "agent": "mini-swe-agent",
+      "model": "<small-open-model>"
+    }
+  ]
+}

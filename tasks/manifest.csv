@@ -1,0 +1,41 @@
+name,family,difficulty,bugs
+k8s-001,k8s,L1,wrong apiVersion
+k8s-002,k8s,L1,targetPort mismatch
+k8s-003,k8s,L1,missing resource limits
+k8s-004,k8s,L2,missing resource limits, wrong apiVersion
+k8s-005,k8s,L2,missing Service selector match, missing ConfigMap reference
+k8s-006,k8s,L2,missing resource limits, missing ConfigMap reference
+k8s-007,k8s,L2,missing resource limits, missing ConfigMap reference
+k8s-008,k8s,L2,missing Service selector match, wrong apiVersion
+k8s-009,k8s,L3,missing resource limits, wrong apiVersion
+k8s-010,k8s,L3,wrong apiVersion, targetPort mismatch
+k8s-011,k8s,L1,wrong apiVersion
+k8s-012,k8s,L1,missing ConfigMap reference
+k8s-013,k8s,L1,wrong apiVersion
+k8s-014,k8s,L2,missing ConfigMap reference, targetPort mismatch
+rest-001,rest,L1,pagination off-by-one
+rest-002,rest,L1,missing timeout
+rest-003,rest,L1,missing retry
+rest-004,rest,L2,missing retry, wrong date parsing
+rest-005,rest,L2,missing timeout, wrong auth header
+rest-006,rest,L2,missing retry, wrong auth header
+rest-007,rest,L2,wrong date parsing, missing retry
+rest-008,rest,L2,missing retry, missing timeout
+rest-009,rest,L3,pagination off-by-one, missing retry
+rest-010,rest,L3,wrong auth header, missing retry
+rest-011,rest,L1,missing retry
+rest-012,rest,L1,missing timeout
+rest-013,rest,L1,missing timeout
+rest-014,rest,L2,wrong auth header, missing timeout
+sql-001,sql,L1,window off-by-one
+sql-002,sql,L1,window off-by-one
+sql-003,sql,L1,timezone boundary
+sql-004,sql,L2,join fan-out, timezone boundary
+sql-005,sql,L2,window off-by-one, timezone boundary
+sql-006,sql,L2,timezone boundary, NULL mishandling
+sql-007,sql,L2,timezone boundary, window off-by-one
+sql-008,sql,L2,window off-by-one, join fan-out
+sql-009,sql,L3,window off-by-one, wrong aggregation grain
+sql-010,sql,L3,wrong aggregation grain, join fan-out
+sql-011,sql,L1,window off-by-one
+sql-012,sql,L1,join fan-out

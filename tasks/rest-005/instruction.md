@@ -1,0 +1,1 @@
+Repair /app/client.py so it authenticates with the documented Bearer scheme, follows next-page cursors, retries 429 responses, and applies a timeout.

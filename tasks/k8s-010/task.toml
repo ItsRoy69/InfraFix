@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "infrafix/k8s-010"
+version = "1.0.0"
+description = "InfraFix-Bench k8s repair task"
+authors = []
+keywords = ["infrafix", "k8s", "repair"]
+
+[metadata]
+family = "k8s"
+difficulty = "L3"
+bugs = "wrong apiVersion, targetPort mismatch"
+seed = "2035"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

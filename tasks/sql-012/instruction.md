@@ -1,0 +1,1 @@
+Repair /app/query.sql. The result must contain one row per customer with each customer's paid order total and include customers with no paid orders.

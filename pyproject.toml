@@ -1,0 +1,17 @@
+[project]
+name = "infrafix-bench"
+version = "0.1.0"
+description = "A small, audited Harbor benchmark for DevOps repair tasks"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML>=6.0,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

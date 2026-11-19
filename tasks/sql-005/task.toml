@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "infrafix/sql-005"
+version = "1.0.0"
+description = "InfraFix-Bench sql repair task"
+authors = []
+keywords = ["infrafix", "sql", "repair"]
+
+[metadata]
+family = "sql"
+difficulty = "L2"
+bugs = "window off-by-one, timezone boundary"
+seed = "2030"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
