@@ -2,8 +2,6 @@
 
 InfraFix-Bench is a reproducible Harbor benchmark for repair tasks across Kubernetes manifests, REST integrations, and SQL/data pipelines. It includes task generators, controls, a verifier library, reward-hack attack tooling, a judge-calibration pilot, and trajectory export scripts.
 
-> The public sample is intentionally small and illustrative. Baselines should not be treated as a model leaderboard.
-
 ## Setup (Windows PowerShell)
 
 ### Prerequisites
